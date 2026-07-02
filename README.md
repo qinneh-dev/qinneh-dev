@@ -17,7 +17,7 @@ I'm a Computer Engineering student at Princess Sumaya University for Technology 
 
 ### 📊 My GitHub Stats
 <p align="left">
-  <img src="https://ghchart.rshah.org/your-github-username" alt="Omar's GitHub Contribution Graph" />
+  <img src="https://ghchart.rshah.org/qinneh-dev" alt="Omar's GitHub Contribution Graph" />
 </p>
 
 ### 📬 Connect with Me
