@@ -16,7 +16,7 @@ My resume site, live at [omaralqinneh.me](https://omaralqinneh.me). CloudFront s
 An AI agent that reads university email in English and Arabic and puts graded deadlines on your calendar. Built for the AWS Agentic AI Hackathon.<br>
 `Bedrock AgentCore` `Strands Agents` `Python`
 
-**Personal cloud platform** (building it now)<br>
+**Personal cloud platform**<br>
 One AWS server for my own VPN, ad-blocking DNS and password manager, set up so it can rebuild itself from code.<br>
 `Terraform` `Kubernetes` `Argo CD` `WireGuard`
 
